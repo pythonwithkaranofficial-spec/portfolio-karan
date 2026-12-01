@@ -3,11 +3,13 @@ import Link from "next/link";
 import { Check, Clock, FileText, Mail, MessageCircle, Phone, RotateCcw, ShieldCheck } from "lucide-react";
 import WorkGrid from "@/components/WorkGrid";
 import { MORE_PROJECTS, PROJECTS } from "@/data/projects";
+import { CATEGORY_LABEL, categoriesOf } from "@/data/categories";
 import { PROCESS, PROFILE, SERVICES, STACK, whatsappLink } from "@/data/profile";
 
 // Cards only need a few fields and up to 3 screenshots; sending less keeps the page light.
 const cardData = PROJECTS.map((p) => ({
   ...p,
+  categories: categoriesOf(p),
   description: "",
   features: [],
   tech: [],
@@ -77,7 +79,12 @@ export default function Home() {
             <ul className="mt-5 divide-y divide-line overflow-hidden rounded-xl2 border border-line bg-bg">
               {MORE_PROJECTS.map((m) => (
                 <li key={m.name} className="flex flex-col gap-1 px-4 py-3 sm:flex-row sm:items-center sm:gap-4">
-                  <span className="font-medium sm:w-64 sm:shrink-0">{m.name}</span>
+                  <span className="font-medium sm:w-64 sm:shrink-0">
+                    {m.name}
+                    {categoriesOf(m).map((c) => (
+                      <span key={c} className="chip ml-2 align-middle text-[11px]">{CATEGORY_LABEL[c]}</span>
+                    ))}
+                  </span>
                   <span className="flex-1 text-sm text-muted">{m.tagline}</span>
                   <span className="text-xs text-muted sm:w-28 sm:text-right">
                     {m.status === "ready" ? "Ready to launch" : "In progress"}

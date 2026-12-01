@@ -38,6 +38,8 @@ export interface Project {
   };
   play?: { downloads?: string; rating?: string };
   featured?: boolean;
+  /** Category ids (set from src/data/categories.ts) */
+  categories?: string[];
 }
 
 export interface MiniProject {

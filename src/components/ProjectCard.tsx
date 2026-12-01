@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Project, Shot } from "@/types";
 import StatusBadge, { KIND_LABEL } from "./StatusBadge";
+import { CATEGORY_LABEL } from "@/data/categories";
 
 /** Small card image: uses the thumbnail and shows a blurred preview until it loads. */
 function Thumb({ s, sizes, eager, className }: { s: Shot; sizes: string; eager: boolean; className: string }) {
@@ -72,6 +73,7 @@ export default function ProjectCard({ p, eager = false }: { p: Project; eager?: 
             <h3 className="line-clamp-2 font-semibold leading-snug">{p.name}</h3>
             <p className="text-xs text-muted">
               {KIND_LABEL[p.kind]}
+              {p.categories?.map((c) => ` · ${CATEGORY_LABEL[c]}`).join("")}
               {p.client ? " · Client project" : ""}
             </p>
           </div>

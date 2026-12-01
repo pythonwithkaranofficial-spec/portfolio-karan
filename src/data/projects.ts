@@ -2383,6 +2383,193 @@ export const MORE_PROJECTS: MiniProject[] = [
     ]
   },
   {
+    "name": "ClassLedger",
+    "kind": "android",
+    "status": "ready",
+    "tagline": "Offline teacher's register: attendance, mark sheets, grades, ranks and PDF report cards",
+    "tech": [
+      "Flutter",
+      "Riverpod",
+      "Drift (SQLite)",
+      "PDF export"
+    ]
+  },
+  {
+    "name": "Rozgaar Ready",
+    "kind": "android",
+    "status": "ready",
+    "tagline": "Voice job-interview practice in Hindi, Hinglish and English for job seekers",
+    "tech": [
+      "Flutter",
+      "Speech to text",
+      "Text to speech",
+      "AdMob"
+    ]
+  },
+  {
+    "name": "ShelfBook: Stock & Billing",
+    "kind": "android",
+    "status": "ready",
+    "tagline": "Offline stock and billing for shops: barcode billing, GST bills on WhatsApp, udhaar khata and reports",
+    "tech": [
+      "Flutter",
+      "SQLite",
+      "Play Billing",
+      "AdMob"
+    ]
+  },
+  {
+    "name": "Folio PDF",
+    "kind": "android",
+    "status": "ready",
+    "tagline": "Offline PDF toolkit with 25 tools: merge, split, sign, compress and Word/Excel/PowerPoint conversion",
+    "tech": [
+      "Flutter",
+      "Kotlin",
+      "Syncfusion PDF",
+      "AdMob"
+    ]
+  },
+  {
+    "name": "Pixloryn",
+    "kind": "android",
+    "status": "ready",
+    "tagline": "Screenshot organiser that reads the text in screenshots, sorts them and searches them offline",
+    "tech": [
+      "Flutter",
+      "Text recognition",
+      "Play Billing"
+    ]
+  },
+  {
+    "name": "Kosh",
+    "kind": "android",
+    "status": "ready",
+    "tagline": "EMI, SIP, FD, PPF, GST, gold and salary calculators in one app",
+    "tech": [
+      "Flutter"
+    ]
+  },
+  {
+    "name": "Sakhi – Period & Pregnancy Tracker",
+    "kind": "android",
+    "status": "ready",
+    "tagline": "Offline period and pregnancy tracker in Hindi and English with a 42-week pregnancy guide",
+    "tech": [
+      "Flutter",
+      "Hindi & English",
+      "AdMob"
+    ]
+  },
+  {
+    "name": "ResumeBuilder",
+    "kind": "android",
+    "status": "in-progress",
+    "tagline": "Offline resume and CV builder with templates, writing help for 60 job roles and PDF export",
+    "tech": [
+      "Flutter",
+      "PDF export",
+      "Play Billing",
+      "AdMob"
+    ]
+  },
+  {
+    "name": "Age & Date Calculator",
+    "kind": "android",
+    "status": "in-progress",
+    "tagline": "Exact age, days between dates and birthday countdowns",
+    "tech": [
+      "Flutter",
+      "Riverpod",
+      "Google Mobile Ads",
+      "flutter_local_notifications"
+    ]
+  },
+  {
+    "name": "Unit Converter Pro",
+    "kind": "android",
+    "status": "in-progress",
+    "tagline": "Offline unit converter for length, weight, temperature, area, volume, speed and data",
+    "tech": [
+      "Flutter",
+      "Riverpod",
+      "Google Mobile Ads",
+      "in_app_purchase"
+    ]
+  },
+  {
+    "name": "StudyForge",
+    "kind": "android",
+    "status": "in-progress",
+    "tagline": "Offline study planner for Classes 9–12 with chapter tracking and focus timers",
+    "tech": [
+      "Kotlin",
+      "Jetpack Compose",
+      "Room",
+      "Hilt"
+    ]
+  },
+  {
+    "name": "Reasoning Tips & Tricks",
+    "kind": "android",
+    "status": "in-progress",
+    "tagline": "Reasoning tricks and practice quizzes for competitive exams",
+    "tech": [
+      "Flutter",
+      "Riverpod",
+      "Hive",
+      "flutter_svg"
+    ]
+  },
+  {
+    "name": "PWK Python IDE",
+    "kind": "android",
+    "status": "in-progress",
+    "tagline": "Write and run Python code offline on the phone, made for students",
+    "tech": [
+      "Flutter",
+      "Riverpod",
+      "Hive",
+      "flutter_inappwebview"
+    ]
+  },
+  {
+    "name": "NCERT Physics Formulas Hub",
+    "kind": "android",
+    "status": "in-progress",
+    "tagline": "NCERT Physics formulas for Classes 9–12, chapter by chapter",
+    "tech": [
+      "Flutter",
+      "Riverpod",
+      "Hive",
+      "flutter_math_fork"
+    ]
+  },
+  {
+    "name": "NCERT Chemistry Formulas Hub",
+    "kind": "android",
+    "status": "in-progress",
+    "tagline": "NCERT Chemistry formulas and reactions for Classes 9–12",
+    "tech": [
+      "Flutter",
+      "Riverpod",
+      "Hive",
+      "flutter_math_fork"
+    ]
+  },
+  {
+    "name": "NCERT Biology Formulas",
+    "kind": "android",
+    "status": "in-progress",
+    "tagline": "NCERT Biology concepts, processes and diagrams for Classes 9–12",
+    "tech": [
+      "Flutter",
+      "Riverpod",
+      "Hive",
+      "flutter_math_fork"
+    ]
+  },
+  {
     "name": "Dhanlaxmi Textiles",
     "kind": "webapp",
     "status": "in-progress",

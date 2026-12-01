@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight, Check, MessageCircle } from "lucide-react";
 import Gallery from "@/components/Gallery";
 import StatusBadge, { KIND_LABEL } from "@/components/StatusBadge";
+import { CATEGORY_LABEL, categoriesOf } from "@/data/categories";
 import { PROJECTS } from "@/data/projects";
 import { whatsappLink } from "@/data/profile";
 
@@ -36,6 +37,7 @@ export default async function ProjectPage({ params }: Params) {
 
   const facts = [
     { k: "Type", v: KIND_LABEL[p.kind] + (p.client ? ` for ${p.client}` : "") },
+    categoriesOf(p).length > 0 && { k: "Category", v: categoriesOf(p).map((c) => CATEGORY_LABEL[c]).join(", ") },
     { k: "Built", v: p.timeline ?? String(p.year) },    p.play?.downloads && { k: "Downloads", v: p.play.downloads },
     p.play?.rating && { k: "Rating", v: `${p.play.rating} ★` },
   ].filter(Boolean) as { k: string; v: string }[];

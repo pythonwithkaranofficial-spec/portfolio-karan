@@ -3,19 +3,22 @@
 import { useMemo, useState } from "react";
 import type { Project } from "@/types";
 import ProjectCard from "./ProjectCard";
+import { CATEGORIES } from "@/data/categories";
 
-const FILTERS = [
+const FILTERS: { id: string; label: string }[] = [
   { id: "all", label: "All" },
+  ...CATEGORIES.map((c) => ({ id: c.id, label: c.label })),
   { id: "client", label: "Client work" },
   { id: "web", label: "Websites & web apps" },
   { id: "android", label: "Android apps" },
   { id: "game", label: "Games" },
   { id: "store", label: "On Play Store" },
-] as const;
-type FilterId = (typeof FILTERS)[number]["id"];
+];
+type FilterId = string;
 
 const match = (p: Project, f: FilterId) =>
   f === "all" ||
+  !!p.categories?.includes(f) ||
   (f === "client" && !!p.client) ||
   (f === "web" && (p.kind === "website" || p.kind === "webapp")) ||
   (f === "android" && p.kind === "android") ||
