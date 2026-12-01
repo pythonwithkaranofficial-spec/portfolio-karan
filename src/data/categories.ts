@@ -88,8 +88,8 @@ export const CATEGORIES: Category[] = [
   {
     id: "business",
     label: "Business",
-    slugs: ["dadawala-clothing-shop", "business-website-designs"],
-    more: ["Dhanlaxmi Textiles", "ShelfBook: Stock & Billing"],
+    slugs: ["business-website-designs"],
+    more: ["ShelfBook: Stock & Billing"],
   },
 ];
 

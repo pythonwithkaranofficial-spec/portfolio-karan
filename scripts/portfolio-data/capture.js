@@ -5,7 +5,6 @@ const path = require("path");
 const OUT = path.join(__dirname, "caps");
 
 const JOBS = [
-  { slug: "dadawala", url: "https://dadawalashop.vercel.app", pages: [["Home", "/"], ["Shop", "/products"], ["Offers", "/offers"], ["About", "/about"], ["Contact", "/contact"]] },
   { slug: "reasonmaster-web", url: "https://reasonmasterindia.vercel.app", pages: [["Home", "/"]] },
   { slug: "legal-portal", url: "https://pythonwithkaran.vercel.app", pages: [["Home", "/"]] },
   { slug: "paperbykaran", url: "https://paperbykaran.vercel.app", pages: [["Home", "/"]] },

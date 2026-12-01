@@ -78,11 +78,6 @@ PROJECTS = [
          links=dict(live="https://paperbykaran.vercel.app"),
          shots=[(C("paperbykaran", "home_desktop.png"), "Home", "desktop")] + [(p, l, "desktop" if "desktop" in p.lower() else "phone") for p, l in inv_shots("Smart Paper Generator AI (website)", [1, 2, 3, 4, 5, 6])],
          also_android=True),
-    dict(slug="dadawala-clothing-shop", inv="DadaWala Clothing Shop", name="DadaWala Clothing Shop", kind="webapp", status="live", featured=True, client="DadaWala Clothing Shop, Bagar (Rajasthan)",
-         tagline="Online clothing store for a family-run shop — catalogue, cart, offers, WhatsApp ordering and an admin panel.",
-         links=dict(live="https://dadawalashop.vercel.app"),
-         shots=[(C("dadawala", f"{n}_{k}.png"), lbl + (" (mobile)" if k == "mobile" else ""), "desktop" if k == "desktop" else "phone")
-                for n, lbl in [("home", "Home"), ("shop", "Product catalogue"), ("offers", "Offers"), ("about", "About"), ("contact", "Contact")] for k in ("desktop", "mobile")]),
     dict(slug="business-website-designs", inv="Karan Saini Web Studio", name="Website Designs for Local Businesses", kind="website", status="ready", featured=True,
          tagline="8 ready-to-customise website designs: clinic, salon, clothing brand, e-commerce, catalogue, business and portfolio.",
          description="A collection of complete, mobile-friendly website designs I built to show local businesses what their site could look like. Each design is a full page with real sections — services, prices, gallery, enquiry form and WhatsApp contact — and can be customised with your name, photos and content in a few days.",
@@ -203,14 +198,13 @@ MORE = [
     ("NCERT Physics Formulas Hub", "android", "in-progress", "NCERT Physics formulas for Classes 9–12, chapter by chapter", "NCERT Physics Formulas Hub"),
     ("NCERT Chemistry Formulas Hub", "android", "in-progress", "NCERT Chemistry formulas and reactions for Classes 9–12", "NCERT Chemistry Formulas Hub"),
     ("NCERT Biology Formulas", "android", "in-progress", "NCERT Biology concepts, processes and diagrams for Classes 9–12", "NCERT Biology Formulas"),
-    ("Dhanlaxmi Textiles", "webapp", "in-progress", "Client project: wholesale and retail textile e-commerce with dealer portal", "Dhanlaxmi Textiles"),
 ]
 
 # Display order on the site: apps first in the owner's chosen sequence, then the rest.
 ORDER = ["pythonwithkaran", "periodic-table-explorer", "purple-monster", "smart-paper-generator", "fontzyle",
          "pyboss", "ncert-math-formulas", "blink-and-remember", "mithai-merge", "tallhour", "klipnest", "abeeloo",
          "kirana-store-tycoon", "school-masti-mania", "school-masti-3d", "holefeast",
-         "dadawala-clothing-shop", "business-website-designs", "reasonmaster-india", "seminarkaran", "pocket-arcade", "app-legal-portal"]
+         "business-website-designs", "reasonmaster-india", "seminarkaran", "pocket-arcade", "app-legal-portal"]
 PROJECTS.sort(key=lambda p: ORDER.index(p["slug"]) if p["slug"] in ORDER else len(ORDER))
 
 def tech_list(t):
@@ -233,10 +227,6 @@ def ts_str(s):
 # Customer-facing rewrites where the inventory text has internal notes.
 OVERRIDE = {
     "smart-paper-generator": dict(tech=["Next.js", "React", "TypeScript", "Tailwind CSS", "Google Gemini AI", "Firebase Auth", "Turso (SQLite)", "Razorpay", "jsPDF & DOCX export"]),
-    "dadawala-clothing-shop": dict(
-        description="A complete online store for DadaWala Clothing Shop in Bagar, Rajasthan — a family clothing business. Customers browse sarees, suits, lehengas, western and kids' wear with Hindi and English labels, view products in multi-photo galleries with colour options, and order through the cart or WhatsApp.",
-        features=["Bilingual Hindi / English navigation", "Category mega-menu: sarees, suits, lehengas, kids' wear and more", "Product pages with photo gallery and colour variants", "Cart, wishlist, offers and order tracking", "WhatsApp chat and store contact with business hours", "Size guide, shipping, returns and policy pages", "Admin pages for products and orders", "Blog, FAQ and careers pages"],
-        tech=["Next.js", "React", "TypeScript", "Tailwind CSS", "shadcn/ui", "Motion", "Vercel"]),
     "seminarkaran": dict(
         description="Personal educator website listing student seminars, Python tutorials, books and software projects, with online, offline and hybrid session options and a YouTube lecture section.",
         tech=["Next.js", "React", "Tailwind CSS", "YouTube", "Vercel"]),
